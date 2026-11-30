@@ -23,15 +23,6 @@
 - 🧱 Comfortable across the stack — backend services, web frontends and the tooling in between
 - 🌱 Currently deep into **Rust**, durable execution and agent sandboxing
 
-### 🚀 What I'm building
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**ForgeRun**](https://github.com/sang-pham/ForgeRun) | A policy-driven, isolated and observable execution runtime for AI agents and untrusted workloads | ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust&logoColor=white&style=flat-square) |
-| [**Holdra**](https://github.com/sang-pham/holdra) | An embeddable, PostgreSQL-native Java library for durable graph workflows | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) |
-| [**Foreman**](https://github.com/sang-pham/foreman) | A mobile-first AI supervisor over a fleet of coding agents | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![Bun](https://img.shields.io/badge/-Bun-000?logo=bun&logoColor=white&style=flat-square) |
-| [**ai-coding-workflow**](https://github.com/sang-pham/ai-coding-workflow) | `flow` — an end-to-end AI-assisted SDLC plugin for Claude Code: requirements → design review → implementation → test gate → merge requests | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
-
 ### 🛠️ Tech stack
 
 <p>
@@ -55,6 +46,14 @@
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sang-pham/sang-pham/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sang-pham/sang-pham/output/github-snake.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/sang-pham/sang-pham/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
